@@ -2011,7 +2011,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomAssetbundle": {
-        "AssetbundleURL": "https://raw.githubusercontent.com/WinudBey/tts-castle-wars-tr/main/dist/assetbundles/effects_blue.unity3d",
+        "AssetbundleURL": "https://raw.githubusercontent.com/WinudBey/tts-castle-wars-tr/a7bf4b8/dist/assetbundles/effects_blue.unity3d",
         "AssetbundleSecondaryURL": "https://raw.githubusercontent.com/stom66/tts-castle-wars/master/AssetBundles/materials.unity3d",
         "MaterialIndex": 0,
         "TypeIndex": 0,
@@ -2836,7 +2836,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomAssetbundle": {
-        "AssetbundleURL": "https://raw.githubusercontent.com/WinudBey/tts-castle-wars-tr/main/dist/assetbundles/effects_red.unity3d",
+        "AssetbundleURL": "https://raw.githubusercontent.com/WinudBey/tts-castle-wars-tr/a7bf4b8/dist/assetbundles/effects_red.unity3d",
         "AssetbundleSecondaryURL": "https://raw.githubusercontent.com/stom66/tts-castle-wars/master/AssetBundles/materials.unity3d",
         "MaterialIndex": 0,
         "TypeIndex": 0,
